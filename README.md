@@ -89,7 +89,7 @@ I work with AI end to end, from models running on my own hardware to cloud APIs 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kurama9coder&bg_color=0D1117&color=00D9FF&line=1E6FFF&point=FF9A1F&area=true&area_color=1E6FFF&hide_border=true&custom_title=Contributions%20(including%20the%20secret%20ones%20%F0%9F%A4%AB)" alt="activity graph" width="100%"/>
+  <img src="https://raw.githubusercontent.com/kurama9coder/kurama9coder/output/activity-graph.svg" alt="activity graph" width="100%"/>
 </p>
 
 <p align="center">
